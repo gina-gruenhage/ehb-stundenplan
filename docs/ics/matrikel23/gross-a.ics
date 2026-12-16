@@ -1009,25 +1009,25 @@ DESCRIPTION:Dozent: Professorin Dr. Mangler\nBachelorbegleitseminar Semina
 LOCATION:C 202
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:V HW 7.18.2 Wahlpflicht Case Studies 2: Fallreflexion Geburt
+DTSTART;TZID=Europe/Berlin:20261215T083000
+DTEND;TZID=Europe/Berlin:20261215T114500
+DTSTAMP:20261216T000000Z
+UID:2f8d0212324c26af@ehb-stundenplan.claudette
+DESCRIPTION:Dozent: Professor Dr. Abou-Dakn\nWahlpflicht Case Studies 2. F
+ allreflexionen Geburt Seminar\nModul: 84-993-20212-7180-V2
+LOCATION:online
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:V HW 7.18.1 Wahlpflicht Case Studies 1: Fallreflexion Schwangersch
  aft
 DTSTART;TZID=Europe/Berlin:20261215T123000
 DTEND;TZID=Europe/Berlin:20261215T154500
 DTSTAMP:20261216T000000Z
-UID:3aa75a0025a7887b@ehb-stundenplan.claudette
+UID:ef81f050da8e40fb@ehb-stundenplan.claudette
 DESCRIPTION:Dozent: Professorin Dr. Simon\nWahlpflicht Case Studies 1: Fal
  lreflexionen Schwangerschaft Seminar\nModul: 84-993-20212-7180-V1
-LOCATION:B 202
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:V HW 7.18.2 Wahlpflicht Case Studies 2: Fallreflexion Geburt
-DTSTART;TZID=Europe/Berlin:20261215T083000
-DTEND;TZID=Europe/Berlin:20261215T114500
-DTSTAMP:20261216T000000Z
-UID:fb1564eec81c83ec@ehb-stundenplan.claudette
-DESCRIPTION:Dozent: Professor Dr. Abou-Dakn\nWahlpflicht Case Studies 2. F
- allreflexionen Geburt Seminar\nModul: 84-993-20212-7180-V2
-LOCATION:B 202
+LOCATION:online
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:V HW 7.18.2 Wahlpflicht Case Studies 2: Fallreflexion Geburt
